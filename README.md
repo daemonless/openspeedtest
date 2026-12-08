@@ -18,12 +18,8 @@ Self-hosted HTML5 Network Speed Test on FreeBSD.
 | **Source** | [https://github.com/openspeedtest/Speed-Test](https://github.com/openspeedtest/Speed-Test) |
 | **Website** | [https://openspeedtest.com/](https://openspeedtest.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -101,6 +97,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **OpenSpeedTest** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install openspeedtest
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -137,6 +141,11 @@ Open `http://<server>:3000` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `3000` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
