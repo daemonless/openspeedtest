@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T11:26:32Z",
+  "generated": "2026-12-11T03:05:56Z",
   "image": "openspeedtest",
   "tags": {
     "latest-aarch64": {
       "app_version": "2.0.9",
       "arch": "aarch64",
-      "generated": "2026-12-01T11:25:44Z",
+      "generated": "2026-12-11T03:04:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,28 +266,28 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7_1,3"
+            "version": "1.30.8_5,3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
