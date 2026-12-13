@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T02:02:15Z",
+  "generated": "2026-12-13T23:43:38Z",
   "image": "openspeedtest",
   "tags": {
     "latest-amd64": {
       "app_version": "2.0.9",
       "arch": "amd64",
-      "generated": "2026-12-11T02:01:29Z",
+      "generated": "2026-12-13T23:43:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_5,3"
+            "version": "1.30.8_6,3"
           },
           {
             "licenses": [
