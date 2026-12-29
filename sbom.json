@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T10:25:01Z",
+  "generated": "2026-12-29T21:35:34Z",
   "image": "openspeedtest",
   "tags": {
     "latest-amd64": {
       "app_version": "2.0.9",
       "arch": "amd64",
-      "generated": "2026-12-26T10:24:22Z",
+      "generated": "2026-12-29T21:34:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_3,3"
+            "version": "1.30.9_4,3"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           }
         ],
         "go": [],
