@@ -3,7 +3,7 @@ name: openspeedtest
 x-daemonless:
   title: "OpenSpeedTest"
   icon: ":material-speedometer:"
-  category: "Utilities"
+  category: "Networking"
   description: "Self-hosted HTML5 Network Speed Test on FreeBSD."
   upstream_url: "https://github.com/openspeedtest/Speed-Test"
   web_url: "https://openspeedtest.com/"
